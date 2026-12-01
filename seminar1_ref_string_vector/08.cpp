@@ -1,22 +1,24 @@
-#include<iostream>
-#include<string>
-#include<cctype>
+#include <iostream>
+#include <string>
+#include <cctype>
+
 void countLetters(const std::string& str, int& numLetters, int& numDigits)
 {
-numLetters = 0;
-numDigits = 0;
-for (std::size_t i = 0; i < str.size(); ++i)
-{
-if (std::isalpha(str[i]))
-numLetters += 1;
-if (std::isdigit(str[i]))
-numDigits += 1;
+    numLetters = 0;
+    numDigits = 0;
+    for (std::size_t i = 0; i < str.size(); ++i)
+    {
+        unsigned char c = str[i];
+        if (std::isalpha(c))
+            ++numLetters;
+        else if (std::isdigit(c))
+            ++numDigits;
+    }
 }
-}
+
 int main()
 {
-std::string s = "Hello123World";
-int letters, digits;
-countLetters(s, letters, digits);
-std::cout << letters << " " << digits << std::endl;
+    int letters = 0, digits = 0;
+    countLetters("Hello123World", letters, digits);
+    std::cout << letters << " " << digits << std::endl;
 }
