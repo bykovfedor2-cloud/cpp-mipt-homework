@@ -1,22 +1,18 @@
-#include<iostream>
-int main()
-{
-std::cout << "1) Int" << std::endl;
-std::cout << "2) Long Long" << std::endl;
-std::cout << "3) Int" << std::endl;
-std::cout << "4) Int" << std::endl;
-std::cout << "5) Int" << std::endl;
-std::cout << "6) Ref" << std::endl;
-std::cout << "7) CRef" << std::endl;
-std::cout << "8) CRef" << std::endl;
-std::cout << "9) CRef" << std::endl;
-std::cout << "10) Ref" << std::endl;
-std::cout << "11) CRef" << std::endl;
-std::cout << "12) CRef" << std::endl;
-std::cout << "13) C-string" << std::endl;
-std::cout << "14) std::string" << std::endl;
-std::cout << "15) C-string" << std::endl;
-std::cout << "16) std::string" << std::endl;
-std::cout << "17) std::string" << std::endl;
-std::cout << "18) C-string" << std::endl;
-}
+1) Int
+2) Long Long
+3) Int
+4) Int
+5) Error
+6) Ref
+7) CRef
+8) CRef
+9) Ref
+10) Ref
+11) CRef
+12) CRef
+13) C-string
+14) std::string
+15) C-string
+16) std::string
+17) std::string
+18) C-string
