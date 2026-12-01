@@ -1,6 +1,5 @@
 #include "circle.hpp"
 #include <cmath>
-#include <algorithm>
 
 Circle::Circle()
     : center_{0.0f, 0.0f}, radius_(1.0f)
